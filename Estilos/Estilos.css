@@ -1,0 +1,75 @@
+﻿body {
+    font-family: "Times New Roman";
+    font-size: 12px;
+    background-color: #F5EEC3;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor,
+.formulario {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    color: #AE0C3E;
+}
+
+.txt {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #C7B299;
+}
+
+.btnCrear,
+.btnGuardar {
+    background: #AFCCA8;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.btnCancelar {
+    background: #C7B299;
+    border: none;
+    padding: 10px 20px;
+}
+
+.btnEditar {
+    background: #F5EEC3;
+    border: none;
+    padding: 5px 10px;
+}
+
+.btnEliminar {
+    background: #AE0C3E;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+}
+
+.grid {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    .grid th {
+        background: #33211C;
+        color: white;
+        padding: 10px;
+    }
+
+    .grid td {
+        border: 1px solid #C7B299;
+        padding: 10px;
+    }
+
+.infoSistema {
+    background: #f4f4f4;
+    padding: 15px;
+    margin-top: 20px;
+}
